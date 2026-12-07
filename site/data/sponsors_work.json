@@ -1,9 +1,9 @@
 {
   "category": "work",
   "source_url": "https://ind.nl/en/public-register-recognised-sponsors/public-register-work",
-  "source_last_updated": "3 November 2026",
-  "scraped_at": "2026-11-30T18:38:52.494493+00:00",
-  "count": 13083,
+  "source_last_updated": "1 December 2026",
+  "scraped_at": "2026-12-07T18:43:28.907734+00:00",
+  "count": 13122,
   "organisations": [
     {
       "organisation": "\"Aa-Dee\" Machinefabriek en Staalbouw Nederland B.V.",
@@ -28,6 +28,10 @@
     {
       "organisation": "1 Cube B.V.",
       "kvk": "82201811"
+    },
+    {
+      "organisation": "10 Select B.V.",
+      "kvk": "61666246"
     },
     {
       "organisation": "100 Grams B.V.",
@@ -174,6 +178,10 @@
       "kvk": "17129684"
     },
     {
+      "organisation": "42NL B.V.",
+      "kvk": "98649574"
+    },
+    {
       "organisation": "4DotNet B.V.",
       "kvk": "04079637"
     },
@@ -196,6 +204,10 @@
     {
       "organisation": "4WEB EU B.V.",
       "kvk": "59251778"
+    },
+    {
+      "organisation": "50five B.V.",
+      "kvk": "66605938"
     },
     {
       "organisation": "50five Charging Solutions NL B.V.",
@@ -934,6 +946,10 @@
       "kvk": "17107828"
     },
     {
+      "organisation": "Adelaer Management Services B.V.",
+      "kvk": "75245124"
+    },
+    {
       "organisation": "Adept Technologies B.V.",
       "kvk": "78766915"
     },
@@ -1402,6 +1418,10 @@
       "kvk": "72188561"
     },
     {
+      "organisation": "Agro Truck en Trailer Service B.V.",
+      "kvk": "08109934"
+    },
+    {
       "organisation": "AgroCare Ontwikkeling B.V.",
       "kvk": "27274144"
     },
@@ -1760,10 +1780,6 @@
     {
       "organisation": "Aldowa Projects B.V.",
       "kvk": "76600416"
-    },
-    {
-      "organisation": "Aleph The Netherlands Corporation B.V.",
-      "kvk": "52636003"
     },
     {
       "organisation": "Alewijnse Netherlands B.V.",
@@ -2270,6 +2286,10 @@
       "kvk": "61663395"
     },
     {
+      "organisation": "Amcor Flexibles Zutphen B.V.",
+      "kvk": "08016794"
+    },
+    {
       "organisation": "Amcor Specialty Cartons Brabant B.V.",
       "kvk": "20073363"
     },
@@ -2422,6 +2442,10 @@
       "kvk": "85926248"
     },
     {
+      "organisation": "AMRUT DISTILLERIES PRIVATE LIMITED",
+      "kvk": "95293906"
+    },
+    {
       "organisation": "AMS Green Markets B.V.",
       "kvk": "83905308"
     },
@@ -2514,6 +2538,10 @@
       "kvk": "63700735"
     },
     {
+      "organisation": "Amvi B.V.",
+      "kvk": "64434125"
+    },
+    {
       "organisation": "AMVS Global B.V.",
       "kvk": "72588179"
     },
@@ -2604,10 +2632,6 @@
     {
       "organisation": "anDREa B.V.",
       "kvk": "83360263"
-    },
-    {
-      "organisation": "Andries Geerse Stedenbouwkundige B.V.",
-      "kvk": "24338706"
     },
     {
       "organisation": "ANDRITZ FEED & BIOFUEL B.V.",
@@ -2748,10 +2772,6 @@
     {
       "organisation": "Antaras ERP Solutions B.V.",
       "kvk": "57377111"
-    },
-    {
-      "organisation": "Antec Europe",
-      "kvk": "24296662"
     },
     {
       "organisation": "Antec Leyden B.V.",
@@ -3038,6 +3058,10 @@
       "kvk": "30215805"
     },
     {
+      "organisation": "Aqua Vision B.V.",
+      "kvk": "11018516"
+    },
+    {
       "organisation": "AquaBattery",
       "kvk": "60486015"
     },
@@ -3228,10 +3252,6 @@
     {
       "organisation": "Argent Energy Netherlands Holding B.V.",
       "kvk": "71874534"
-    },
-    {
-      "organisation": "Argentex B.V.",
-      "kvk": "81662076"
     },
     {
       "organisation": "Argentrade International B.V.",
@@ -4474,10 +4494,6 @@
       "kvk": "53743792"
     },
     {
-      "organisation": "Baat accountants en adviseurs",
-      "kvk": "14118248"
-    },
-    {
       "organisation": "Baat Medical Products B.V.",
       "kvk": "08130406"
     },
@@ -5082,6 +5098,10 @@
       "kvk": "81920237"
     },
     {
+      "organisation": "Beauty Business Holland B.V.",
+      "kvk": "95856625"
+    },
+    {
       "organisation": "Beckhoff Automation B.V.",
       "kvk": "34068873"
     },
@@ -5346,6 +5366,10 @@
       "kvk": "09094528"
     },
     {
+      "organisation": "Beurs van Berlage Exploitatie B.V.",
+      "kvk": "34306603"
+    },
+    {
       "organisation": "Beveco Gebouwautomatisering B.V.",
       "kvk": "24429527"
     },
@@ -5564,6 +5588,10 @@
     {
       "organisation": "Bionomic B.V.",
       "kvk": "83535543"
+    },
+    {
+      "organisation": "Bioplastics B.V.",
+      "kvk": "14060982"
     },
     {
       "organisation": "Bioriginal Europe/Asia B.V.",
@@ -5950,6 +5978,10 @@
       "kvk": "52644855"
     },
     {
+      "organisation": "BlueOOS B.V.",
+      "kvk": "20149791"
+    },
+    {
       "organisation": "Blueprint Automation B.V.",
       "kvk": "30089111"
     },
@@ -6020,6 +6052,10 @@
     {
       "organisation": "BMS Netherlands Operations B.V.",
       "kvk": "81072058"
+    },
+    {
+      "organisation": "BMT Netherlands B.V.",
+      "kvk": "57694192"
     },
     {
       "organisation": "BMW Finance N.V.",
@@ -6246,6 +6282,10 @@
       "kvk": "96407204"
     },
     {
+      "organisation": "Booking Partner Division NL B.V.",
+      "kvk": "42139281"
+    },
+    {
       "organisation": "Booking.com B.V.",
       "kvk": "31047344"
     },
@@ -6468,6 +6508,10 @@
     {
       "organisation": "Bouter Cheese B.V.",
       "kvk": "11023210"
+    },
+    {
+      "organisation": "Bouw-Adviesbureau Van der Zanden B.V.",
+      "kvk": "17176372"
     },
     {
       "organisation": "Bouwbedrijf M.K. B.V.",
@@ -6830,6 +6874,10 @@
       "kvk": "75926296"
     },
     {
+      "organisation": "Brilliance B.V.",
+      "kvk": "86242768"
+    },
+    {
       "organisation": "Brilmij Groep B.V.",
       "kvk": "31047357"
     },
@@ -6926,6 +6974,10 @@
       "kvk": "84423013"
     },
     {
+      "organisation": "Brouwers Industrial Services B.V.",
+      "kvk": "74490117"
+    },
+    {
       "organisation": "Brown-Forman Netherlands B.V.",
       "kvk": "34313023"
     },
@@ -6988,6 +7040,10 @@
     {
       "organisation": "BTG BioLiquids B.V.",
       "kvk": "08167874"
+    },
+    {
+      "organisation": "BTG Electronics Design B.V.",
+      "kvk": "24375374"
     },
     {
       "organisation": "BTS in Amsterdam B.V.",
@@ -7196,10 +7252,6 @@
     {
       "organisation": "BUX Technology B.V.",
       "kvk": "58403787"
-    },
-    {
-      "organisation": "BuyBay B.V.",
-      "kvk": "59498862"
     },
     {
       "organisation": "BW Global (Europe) B.V.",
@@ -7774,10 +7826,6 @@
       "kvk": "55552765"
     },
     {
-      "organisation": "Caselex B.V.",
-      "kvk": "64887944"
-    },
-    {
       "organisation": "Casengo Facilities B.V.",
       "kvk": "56953054"
     },
@@ -7856,6 +7904,10 @@
     {
       "organisation": "Cathay Pacific Airways Limited",
       "kvk": "34079171"
+    },
+    {
+      "organisation": "Cato Composites B.V.",
+      "kvk": "30249080"
     },
     {
       "organisation": "Cato Networks (EU) B.V.",
@@ -8182,6 +8234,10 @@
       "kvk": "14090826"
     },
     {
+      "organisation": "Centrum Voor Tandheelhunde Helmond B.V.",
+      "kvk": "96929588"
+    },
+    {
       "organisation": "Centrum voor Tandheelkunde Maarheeze B.V.",
       "kvk": "73473782"
     },
@@ -8246,10 +8302,6 @@
       "kvk": "32130659"
     },
     {
-      "organisation": "CET Logistics B.V.",
-      "kvk": "70898375"
-    },
-    {
       "organisation": "CETIN International N.V.",
       "kvk": "95116648"
     },
@@ -8268,6 +8320,10 @@
     {
       "organisation": "Cevinio B.V.",
       "kvk": "34219654"
+    },
+    {
+      "organisation": "CEYAS B.V.",
+      "kvk": "97826790"
     },
     {
       "organisation": "CF (Netherlands) Holdings Limited B.V.",
@@ -8304,6 +8360,10 @@
     {
       "organisation": "CGI Nederland B.V.",
       "kvk": "33136004"
+    },
+    {
+      "organisation": "CGM Continental B.V.",
+      "kvk": "42081871"
     },
     {
       "organisation": "Chain Fashion Industries",
@@ -8448,10 +8508,6 @@
     {
       "organisation": "Chemploy B.V.",
       "kvk": "62267604"
-    },
-    {
-      "organisation": "ChemPoint.com EMEA B.V.",
-      "kvk": "50893254"
     },
     {
       "organisation": "Chemship B.V.",
@@ -8826,10 +8882,6 @@
       "kvk": "72954590"
     },
     {
-      "organisation": "Circular IQ B.V.",
-      "kvk": "65210956"
-    },
-    {
       "organisation": "Circularise B.V.",
       "kvk": "66543339"
     },
@@ -9192,6 +9244,10 @@
     {
       "organisation": "CMC Group Europe B.V.",
       "kvk": "33224969"
+    },
+    {
+      "organisation": "CMC International Trade & Service B.V.",
+      "kvk": "77743008"
     },
     {
       "organisation": "CME Amsterdam B.V.",
@@ -10834,6 +10890,10 @@
       "kvk": "35026025"
     },
     {
+      "organisation": "DACCS B.V.",
+      "kvk": "83537848"
+    },
+    {
       "organisation": "Dachser Netherlands B.V.",
       "kvk": "09039871"
     },
@@ -10918,6 +10978,10 @@
       "kvk": "64235254"
     },
     {
+      "organisation": "Dalli-De Klok B.V.",
+      "kvk": "14054023"
+    },
+    {
       "organisation": "Dalsem B.V.",
       "kvk": "27221420"
     },
@@ -10990,10 +11054,6 @@
       "kvk": "28034356"
     },
     {
-      "organisation": "Dan-Bunkering B.V.",
-      "kvk": "75566532"
-    },
-    {
       "organisation": "Danfoss B.V.",
       "kvk": "24227769"
     },
@@ -11064,6 +11124,10 @@
     {
       "organisation": "Darwin Recruitment B.V.",
       "kvk": "53725514"
+    },
+    {
+      "organisation": "Dash0 B.V.",
+      "kvk": "42115158"
     },
     {
       "organisation": "Dashmote B.V.",
@@ -11148,10 +11212,6 @@
     {
       "organisation": "DataPebbles B.V.",
       "kvk": "78354617"
-    },
-    {
-      "organisation": "DataProphet International Operations B.V.",
-      "kvk": "77590082"
     },
     {
       "organisation": "DataSnipper B.V.",
@@ -11364,10 +11424,6 @@
     {
       "organisation": "De Kleijn Energy Consulting B.V.",
       "kvk": "52926915"
-    },
-    {
-      "organisation": "De Kok Staalbouw B.V.",
-      "kvk": "20074900"
     },
     {
       "organisation": "De Koninklijke Nederlandse Munt N.V.",
@@ -11858,6 +11914,10 @@
       "kvk": "28071545"
     },
     {
+      "organisation": "Den Bosch Engineering",
+      "kvk": "88476235"
+    },
+    {
       "organisation": "Den Haag",
       "kvk": "27370927"
     },
@@ -11880,10 +11940,6 @@
     {
       "organisation": "Denham The Jeanmaker B.V.",
       "kvk": "57908680"
-    },
-    {
-      "organisation": "Denim City HQ B.V.",
-      "kvk": "59138785"
     },
     {
       "organisation": "Denka International B.V.",
@@ -13078,6 +13134,10 @@
       "kvk": "66849381"
     },
     {
+      "organisation": "Dutch Bestsellers B.V.",
+      "kvk": "18060693"
+    },
+    {
       "organisation": "Dutch Boosting Group B.V.",
       "kvk": "09216835"
     },
@@ -13478,6 +13538,10 @@
       "kvk": "08113175"
     },
     {
+      "organisation": "EATRIS ERIC",
+      "kvk": "59239247"
+    },
+    {
       "organisation": "eBay International Management B.V.",
       "kvk": "71993312"
     },
@@ -13632,6 +13696,10 @@
     {
       "organisation": "ECORYS Nederland B.V.",
       "kvk": "24316726"
+    },
+    {
+      "organisation": "Ecoson B.V.",
+      "kvk": "01050101"
     },
     {
       "organisation": "Eco-Well B.V.",
@@ -13914,6 +13982,10 @@
       "kvk": "08140115"
     },
     {
+      "organisation": "E-Label Brabant B.V.",
+      "kvk": "93392559"
+    },
+    {
       "organisation": "Elacin International B.V.",
       "kvk": "18130264"
     },
@@ -14172,6 +14244,10 @@
     {
       "organisation": "Elycio Talen B.V.",
       "kvk": "58174338"
+    },
+    {
+      "organisation": "Elysee Netherlands B.V.",
+      "kvk": "85860042"
     },
     {
       "organisation": "E-magy B.V.",
@@ -16350,6 +16426,10 @@
       "kvk": "87941031"
     },
     {
+      "organisation": "Fil Investment Management (Luxembourg) S.à r.l. Netherlands Branch.",
+      "kvk": "42027030"
+    },
+    {
       "organisation": "Filasflex Uitzendbureau B.V.",
       "kvk": "59701137"
     },
@@ -17450,6 +17530,10 @@
       "kvk": "85202673"
     },
     {
+      "organisation": "Fruitmasters Veiling B.V.",
+      "kvk": "11018591"
+    },
+    {
       "organisation": "Fruitone Europe",
       "kvk": "56993137"
     },
@@ -17752,6 +17836,10 @@
     {
       "organisation": "G3 Worldwide Mail",
       "kvk": "27190356"
+    },
+    {
+      "organisation": "G4S Beheer B.V.",
+      "kvk": "33145682"
     },
     {
       "organisation": "GA International Inc.",
@@ -18914,10 +19002,6 @@
       "kvk": "55180361"
     },
     {
-      "organisation": "GraphPolaris Holdings B.V.",
-      "kvk": "93300131"
-    },
-    {
       "organisation": "Graphtec Europe B.V.",
       "kvk": "82114137"
     },
@@ -19126,16 +19210,16 @@
       "kvk": "04079099"
     },
     {
+      "organisation": "Groove Quantum B.V.",
+      "kvk": "92696112"
+    },
+    {
       "organisation": "Group 2000 Nederland B.V.",
       "kvk": "06061483"
     },
     {
       "organisation": "Group Moovs B.V.",
       "kvk": "28066374"
-    },
-    {
-      "organisation": "GROUP9 B.V.",
-      "kvk": "52504875"
     },
     {
       "organisation": "GroupA B.V.",
@@ -19152,10 +19236,6 @@
     {
       "organisation": "Groupon Netherlands B.V.",
       "kvk": "14130545"
-    },
-    {
-      "organisation": "Growatt New Energy B.V.",
-      "kvk": "73162027"
     },
     {
       "organisation": "Growers Packers B.V.",
@@ -19350,10 +19430,6 @@
       "kvk": "63430975"
     },
     {
-      "organisation": "Gyron Crew B.V.",
-      "kvk": "18070710"
-    },
-    {
       "organisation": "H & H Select B.V.",
       "kvk": "24437257"
     },
@@ -19432,6 +19508,10 @@
     {
       "organisation": "Haagstad Multi Service B.V.",
       "kvk": "27181560"
+    },
+    {
+      "organisation": "Haan Industrial Services B.V.",
+      "kvk": "14634548"
     },
     {
       "organisation": "Haas-Mondomix B.V.",
@@ -19918,6 +19998,10 @@
       "kvk": "61804177"
     },
     {
+      "organisation": "HC to Green B.V.",
+      "kvk": "92054692"
+    },
+    {
       "organisation": "HCL Technologies B.V.",
       "kvk": "58805206"
     },
@@ -19952,6 +20036,10 @@
     {
       "organisation": "HEAD Uitzendbureau B.V.",
       "kvk": "24428815"
+    },
+    {
+      "organisation": "HeadFirst B.V.",
+      "kvk": "34091804"
     },
     {
       "organisation": "Headlands Technologies Europe B.V.",
@@ -20394,6 +20482,10 @@
       "kvk": "51762676"
     },
     {
+      "organisation": "Hikari Miso Trading (EU) B.V.",
+      "kvk": "42155515"
+    },
+    {
       "organisation": "Hikrobot Europe B.V.",
       "kvk": "92001890"
     },
@@ -20632,6 +20724,10 @@
     {
       "organisation": "Hofman Dujardin Architecten B.V.",
       "kvk": "59749199"
+    },
+    {
+      "organisation": "Hofsecure",
+      "kvk": "72468440"
     },
     {
       "organisation": "Hofstetter B.V.",
@@ -21622,8 +21718,16 @@
       "kvk": "27348492"
     },
     {
+      "organisation": "icetubs B.V.",
+      "kvk": "87358891"
+    },
+    {
       "organisation": "Iceventures B.V.",
       "kvk": "34154076"
+    },
+    {
+      "organisation": "ICEYE Netherlands B.V.",
+      "kvk": "42031864"
     },
     {
       "organisation": "iChoosr B.V.",
@@ -22058,6 +22162,10 @@
       "kvk": "59036613"
     },
     {
+      "organisation": "In2Dialog B.V.",
+      "kvk": "88334716"
+    },
+    {
       "organisation": "In2Intel B.V.",
       "kvk": "75572958"
     },
@@ -22260,6 +22368,10 @@
     {
       "organisation": "Infinite Simulation Systems B.V.",
       "kvk": "31050053"
+    },
+    {
+      "organisation": "Infinity Analysis & Consultancy B.V.",
+      "kvk": "67965660"
     },
     {
       "organisation": "Infinity Global Europe B.V.",
@@ -22846,12 +22958,20 @@
       "kvk": "74556681"
     },
     {
+      "organisation": "Interdobs B.V.",
+      "kvk": "24384758"
+    },
+    {
       "organisation": "Interdos Pharma B.V.",
       "kvk": "24273897"
     },
     {
       "organisation": "Interface European Manufacturing B.V.",
       "kvk": "50970364"
+    },
+    {
+      "organisation": "Interface International B.V.",
+      "kvk": "09035655"
     },
     {
       "organisation": "Interflon B.V.",
@@ -23434,6 +23554,10 @@
       "kvk": "62928082"
     },
     {
+      "organisation": "ISNL B.V.",
+      "kvk": "97958026"
+    },
+    {
       "organisation": "Isobionics B.V.",
       "kvk": "14098887"
     },
@@ -23480,10 +23604,6 @@
     {
       "organisation": "Italiaans Restaurant La Madonnina",
       "kvk": "34138806"
-    },
-    {
-      "organisation": "ITAM solutions B.V.",
-      "kvk": "17215145"
     },
     {
       "organisation": "IT-Button.com B.V.",
@@ -24418,6 +24538,10 @@
       "kvk": "32109762"
     },
     {
+      "organisation": "Kaminski Advies B.V.",
+      "kvk": "86918850"
+    },
+    {
       "organisation": "Kanefusa Europe B.V.",
       "kvk": "17106559"
     },
@@ -24536,6 +24660,10 @@
     {
       "organisation": "KazMunaiGaz Finance Sub B.V.",
       "kvk": "34249875"
+    },
+    {
+      "organisation": "KB Segro B.V.",
+      "kvk": "84718048"
     },
     {
       "organisation": "KC International Netherlands B.V.",
@@ -24676,6 +24804,10 @@
     {
       "organisation": "KERN Engineers B.V.",
       "kvk": "81776896"
+    },
+    {
+      "organisation": "Kernpraktijken Fysiogroep Zaandam",
+      "kvk": "72773634"
     },
     {
       "organisation": "Kerridge Commercial Systems (Nederland) B.V.",
@@ -24904,6 +25036,10 @@
     {
       "organisation": "KINETI B.V.",
       "kvk": "69124809"
+    },
+    {
+      "organisation": "Kineto B.V.",
+      "kvk": "42092048"
     },
     {
       "organisation": "Kinetron",
@@ -26294,14 +26430,6 @@
       "kvk": "24441877"
     },
     {
-      "organisation": "Lely Nederland N.V.",
-      "kvk": "24441878"
-    },
-    {
-      "organisation": "Lely Services B.V.",
-      "kvk": "59364335"
-    },
-    {
       "organisation": "Lely Technologies",
       "kvk": "27184864"
     },
@@ -26544,10 +26672,6 @@
     {
       "organisation": "LifeQ B.V.",
       "kvk": "69311544"
-    },
-    {
-      "organisation": "Lifetri Uitvaartverzekeringen N.V.",
-      "kvk": "69933332"
     },
     {
       "organisation": "L-IFT B.V.",
@@ -27474,10 +27598,6 @@
       "kvk": "68965044"
     },
     {
-      "organisation": "Mach 2 Pharmafreight B.V.",
-      "kvk": "73746851"
-    },
-    {
       "organisation": "Mach development B.V.",
       "kvk": "34210018"
     },
@@ -27702,6 +27822,10 @@
       "kvk": "17038197"
     },
     {
+      "organisation": "Makker Hoortoestellen Retail B.V.",
+      "kvk": "80829295"
+    },
+    {
       "organisation": "Makmende Media B.V.",
       "kvk": "34243945"
     },
@@ -27902,10 +28026,6 @@
       "kvk": "17221892"
     },
     {
-      "organisation": "Marel Customer Center B.V.",
-      "kvk": "88473015"
-    },
-    {
       "organisation": "Marel Further Processing B.V.",
       "kvk": "16059374"
     },
@@ -28078,6 +28198,10 @@
       "kvk": "34233879"
     },
     {
+      "organisation": "MarvelXai B.V.",
+      "kvk": "96622970"
+    },
+    {
       "organisation": "Marvesa Oils & Fats B.V.",
       "kvk": "24495280"
     },
@@ -28140,6 +28264,10 @@
     {
       "organisation": "Matchcare B.V.",
       "kvk": "09096118"
+    },
+    {
+      "organisation": "MatcHR B.V.",
+      "kvk": "72759291"
     },
     {
       "organisation": "MatchWornShirt B.V.",
@@ -28442,10 +28570,6 @@
       "kvk": "54844460"
     },
     {
-      "organisation": "Meatable B.V.",
-      "kvk": "71904255"
-    },
-    {
       "organisation": "Mecal Applied Mechanics",
       "kvk": "06091001"
     },
@@ -28584,10 +28708,6 @@
     {
       "organisation": "Medisch Centrum Rotterdam Kralingen B.V.",
       "kvk": "24407629"
-    },
-    {
-      "organisation": "Medische Haartransplantatie Klinieken B.V.",
-      "kvk": "74565745"
     },
     {
       "organisation": "Mediservice B.V.",
@@ -28850,10 +28970,6 @@
       "kvk": "53569660"
     },
     {
-      "organisation": "Meridian IT B.V.",
-      "kvk": "01093603"
-    },
-    {
       "organisation": "Merino Consulting Services B.V.",
       "kvk": "58077812"
     },
@@ -28880,10 +28996,6 @@
     {
       "organisation": "Merus B.V.",
       "kvk": "98602152"
-    },
-    {
-      "organisation": "Merus N.V.",
-      "kvk": "30189136"
     },
     {
       "organisation": "Merwede Valves B.V.",
@@ -29088,6 +29200,10 @@
     {
       "organisation": "MHI International Investment B.V.",
       "kvk": "34268419"
+    },
+    {
+      "organisation": "MHP Trade B.V.",
+      "kvk": "71930973"
     },
     {
       "organisation": "MI Company B.V.",
@@ -29520,6 +29636,10 @@
     {
       "organisation": "MM Metal Recycling B.V.",
       "kvk": "66349389"
+    },
+    {
+      "organisation": "MMBS Holding B.V.",
+      "kvk": "30236174"
     },
     {
       "organisation": "MMD-Monitors & Displays Nederland B.V.",
@@ -29974,6 +30094,10 @@
       "kvk": "85778656"
     },
     {
+      "organisation": "Mount Analytics B.V.",
+      "kvk": "90564324"
+    },
+    {
       "organisation": "Mount Consulting B.V.",
       "kvk": "76468186"
     },
@@ -29984,6 +30108,10 @@
     {
       "organisation": "Movado Group Nederland B.V.",
       "kvk": "34242495"
+    },
+    {
+      "organisation": "Movares Nederland B.V.",
+      "kvk": "30124367"
     },
     {
       "organisation": "Move Mobility B.V.",
@@ -30180,10 +30308,6 @@
     {
       "organisation": "MTU Maintenance Lease Services B.V.",
       "kvk": "59043733"
-    },
-    {
-      "organisation": "MUD Jeans International B.V.",
-      "kvk": "55383904"
     },
     {
       "organisation": "Muehlhan B.V.",
@@ -30570,6 +30694,10 @@
       "kvk": "85677477"
     },
     {
+      "organisation": "Naviam Netherlands B.V.",
+      "kvk": "52889300"
+    },
+    {
       "organisation": "Navico Group EMEA B.V.",
       "kvk": "33230020"
     },
@@ -30668,6 +30796,10 @@
     {
       "organisation": "Nector Holdings B.V.",
       "kvk": "80425232"
+    },
+    {
+      "organisation": "NED Engineering B.V.",
+      "kvk": "67315178"
     },
     {
       "organisation": "Nedair Freight B.V.",
@@ -30824,10 +30956,6 @@
     {
       "organisation": "Nelipak B.V.",
       "kvk": "12021271"
-    },
-    {
-      "organisation": "Nelissen & Van Alten Juristen B.V.",
-      "kvk": "87725819"
     },
     {
       "organisation": "Nelson Schoenen B.V.",
@@ -31810,10 +31938,6 @@
       "kvk": "90711815"
     },
     {
-      "organisation": "Nordcloud B.V.",
-      "kvk": "65075455"
-    },
-    {
       "organisation": "Norden Shipping and Engineering B.V.",
       "kvk": "89498216"
     },
@@ -31828,10 +31952,6 @@
     {
       "organisation": "Nordic Hydropower Aktiebolag",
       "kvk": "62907239"
-    },
-    {
-      "organisation": "Nordiqes B.V.",
-      "kvk": "84274131"
     },
     {
       "organisation": "Nordkraft B.V.",
@@ -32332,6 +32452,10 @@
     {
       "organisation": "NXT LVL Accountants B.V.",
       "kvk": "69192154"
+    },
+    {
+      "organisation": "Nxt Museum B.V.",
+      "kvk": "99273071"
     },
     {
       "organisation": "Nyk Holding (Europe) B.V.",
@@ -32928,6 +33052,10 @@
     {
       "organisation": "O'Neill Europe B.V.",
       "kvk": "28036121"
+    },
+    {
+      "organisation": "OneLane Staffing & Corporate Services B.V.",
+      "kvk": "87895129"
     },
     {
       "organisation": "Onelinq B.V.",
@@ -33774,6 +33902,10 @@
       "kvk": "64687309"
     },
     {
+      "organisation": "Palm-Co B.V.",
+      "kvk": "72113367"
+    },
+    {
       "organisation": "PalmSens B.V.",
       "kvk": "55590705"
     },
@@ -34008,10 +34140,6 @@
     {
       "organisation": "PASSER LARS B.V.",
       "kvk": "86581333"
-    },
-    {
-      "organisation": "Passionate People B.V.",
-      "kvk": "69095876"
     },
     {
       "organisation": "PassiveLogic Netherlands B.V.",
@@ -34864,10 +34992,6 @@
     {
       "organisation": "Plaxonic Europe B.V.",
       "kvk": "84545062"
-    },
-    {
-      "organisation": "PLAYERUNKNOWN PRODUCTIONS B.V.",
-      "kvk": "81656335"
     },
     {
       "organisation": "Playseats B.V.",
@@ -35842,10 +35966,6 @@
       "kvk": "66297826"
     },
     {
-      "organisation": "PSP Projecten B.V.",
-      "kvk": "81354762"
-    },
-    {
       "organisation": "PSV N.V.",
       "kvk": "17104199"
     },
@@ -36340,6 +36460,10 @@
     {
       "organisation": "Quatt B.V.",
       "kvk": "82048037"
+    },
+    {
+      "organisation": "Qube Research & Technologies Paris SAS, Netherlands Branch",
+      "kvk": "98590308"
     },
     {
       "organisation": "QUBITRIUM B.V.",
@@ -36874,6 +36998,10 @@
       "kvk": "31044812"
     },
     {
+      "organisation": "Red Detachering B.V.",
+      "kvk": "60845309"
+    },
+    {
       "organisation": "Red Hat B.V.",
       "kvk": "32110594"
     },
@@ -36968,6 +37096,10 @@
     {
       "organisation": "Referral Factory B.V.",
       "kvk": "71193529"
+    },
+    {
+      "organisation": "Refined Technologies EU B.V.",
+      "kvk": "70663270"
     },
     {
       "organisation": "Refinitiv Netherlands B.V.",
@@ -37256,6 +37388,10 @@
     {
       "organisation": "Resolve Salvage & Fire (Netherlands) B.V.",
       "kvk": "68215495"
+    },
+    {
+      "organisation": "Resonate Labs B.V.",
+      "kvk": "98891340"
     },
     {
       "organisation": "ReSource Sustainable Technologies B.V.",
@@ -37638,6 +37774,10 @@
       "kvk": "52686310"
     },
     {
+      "organisation": "Robeco Institutional Asset Management B.V.",
+      "kvk": "24123167"
+    },
+    {
       "organisation": "Robeco Nederland B.V.",
       "kvk": "24143763"
     },
@@ -37950,6 +38090,10 @@
       "kvk": "51030020"
     },
     {
+      "organisation": "Roularta Media Nederland B.V.",
+      "kvk": "32055487"
+    },
+    {
       "organisation": "Rousselot B.V.",
       "kvk": "01050139"
     },
@@ -38000,6 +38144,10 @@
     {
       "organisation": "Royal Lactalis Leerdammer B.V.",
       "kvk": "23073850"
+    },
+    {
+      "organisation": "Royal Pride Holland B.V.",
+      "kvk": "18082234"
     },
     {
       "organisation": "Royal Reesink B.V.",
@@ -38240,6 +38388,10 @@
     {
       "organisation": "S2IX B.V.",
       "kvk": "92892493"
+    },
+    {
+      "organisation": "S2IX International",
+      "kvk": "73325066"
     },
     {
       "organisation": "s360 Digital NL B.V.",
@@ -39076,6 +39228,10 @@
     {
       "organisation": "SD Worx HCM B.V.",
       "kvk": "24396261"
+    },
+    {
+      "organisation": "SD Worx Nederland B.V.",
+      "kvk": "62997734"
     },
     {
       "organisation": "SD Worx Payrolling B.V.",
@@ -40366,6 +40522,10 @@
       "kvk": "73729574"
     },
     {
+      "organisation": "Skyline Air Services B.V.",
+      "kvk": "57078815"
+    },
+    {
       "organisation": "SkylineDx B.V.",
       "kvk": "58599797"
     },
@@ -40444,10 +40604,6 @@
     {
       "organisation": "SLJ Investment Partners B.V.",
       "kvk": "62856642"
-    },
-    {
-      "organisation": "SLK Software Netherlands B.V.",
-      "kvk": "34258286"
     },
     {
       "organisation": "SLR Consulting Netherlands B.V.",
@@ -43262,6 +43418,10 @@
       "kvk": "40531234"
     },
     {
+      "organisation": "Stichting Z-CERT",
+      "kvk": "67374972"
+    },
+    {
       "organisation": "Stichting ZDHC Foundation",
       "kvk": "62332252"
     },
@@ -43664,6 +43824,10 @@
     {
       "organisation": "Suncom Energy B.V.",
       "kvk": "76293289"
+    },
+    {
+      "organisation": "Sunda B.V.",
+      "kvk": "70455325"
     },
     {
       "organisation": "Sundai Europe B.V.",
@@ -44854,6 +45018,10 @@
       "kvk": "63326426"
     },
     {
+      "organisation": "Teampraktijk Krog",
+      "kvk": "66373115"
+    },
+    {
       "organisation": "Tebi B.V.",
       "kvk": "82179204"
     },
@@ -45038,10 +45206,6 @@
       "kvk": "12029432"
     },
     {
-      "organisation": "TEKHNE B.V.",
-      "kvk": "59034955"
-    },
-    {
       "organisation": "Teklink Europe B.V.",
       "kvk": "09127620"
     },
@@ -45086,7 +45250,7 @@
       "kvk": "33287824"
     },
     {
-      "organisation": "Teleplan International N.V.",
+      "organisation": "Teleplan International B.V.",
       "kvk": "10044356"
     },
     {
@@ -45094,7 +45258,7 @@
       "kvk": "82568774"
     },
     {
-      "organisation": "Telespazio Belgium",
+      "organisation": "Telespazio BeNeLux SRL",
       "kvk": "27335813"
     },
     {
@@ -45128,10 +45292,6 @@
     {
       "organisation": "Tellow B.V.",
       "kvk": "72550414"
-    },
-    {
-      "organisation": "Telnyx Netherlands B.V.",
-      "kvk": "82622124"
     },
     {
       "organisation": "Tembo 4x4 e-LV B.V.",
@@ -46202,6 +46362,10 @@
       "kvk": "30174292"
     },
     {
+      "organisation": "TMA Logistics B.V.",
+      "kvk": "67656285"
+    },
+    {
       "organisation": "TMC Applied Science B.V.",
       "kvk": "17200644"
     },
@@ -46554,6 +46718,10 @@
       "kvk": "33145098"
     },
     {
+      "organisation": "Total Care Logistics B.V.",
+      "kvk": "68813058"
+    },
+    {
       "organisation": "Total Concept Group B.V.",
       "kvk": "58604480"
     },
@@ -46774,6 +46942,10 @@
       "kvk": "78091624"
     },
     {
+      "organisation": "Trans-People B.V.",
+      "kvk": "80141684"
+    },
+    {
       "organisation": "TransPerfect Translations B.V.",
       "kvk": "34251476"
     },
@@ -46912,6 +47084,10 @@
     {
       "organisation": "Trespa International B.V.",
       "kvk": "24270677"
+    },
+    {
+      "organisation": "Tresprimos B.V.",
+      "kvk": "52196380"
     },
     {
       "organisation": "Trésviri Cost Engineering Solutions B.V.",
@@ -47366,10 +47542,6 @@
       "kvk": "69802874"
     },
     {
-      "organisation": "Twintos B.V.",
-      "kvk": "66640504"
-    },
-    {
       "organisation": "Twitter Netherlands B.V.",
       "kvk": "56672179"
     },
@@ -47580,10 +47752,6 @@
     {
       "organisation": "Unc Inc B.V.",
       "kvk": "64721868"
-    },
-    {
-      "organisation": "Unconstrained Robotics B.V.",
-      "kvk": "64165914"
     },
     {
       "organisation": "Undagrid B.V.",
@@ -47958,10 +48126,6 @@
       "kvk": "51837609"
     },
     {
-      "organisation": "Upjohn Export B.V.",
-      "kvk": "74464493"
-    },
-    {
       "organisation": "UPM-Kymmene B.V.",
       "kvk": "33111674"
     },
@@ -48214,10 +48378,6 @@
       "kvk": "17240011"
     },
     {
-      "organisation": "Valyuu B.V.",
-      "kvk": "78352452"
-    },
-    {
       "organisation": "VAM WaterTech",
       "kvk": "22048246"
     },
@@ -48440,6 +48600,10 @@
     {
       "organisation": "Van Leeuwen Buizen Groep B.V.",
       "kvk": "23038035"
+    },
+    {
+      "organisation": "Van Leeuwen Truckservice B.V.",
+      "kvk": "29018034"
     },
     {
       "organisation": "Van Lieshout Snacks B.V.",
@@ -49202,6 +49366,10 @@
       "kvk": "27168771"
     },
     {
+      "organisation": "Viatris Export B.V.",
+      "kvk": "74464493"
+    },
+    {
       "organisation": "Viatris Healthcare B.V.",
       "kvk": "61553069"
     },
@@ -49498,6 +49666,10 @@
       "kvk": "60893125"
     },
     {
+      "organisation": "Vision-Box Netherlands B.V.",
+      "kvk": "61639516"
+    },
+    {
       "organisation": "VisionLabs B.V.",
       "kvk": "69469830"
     },
@@ -49588,10 +49760,6 @@
     {
       "organisation": "VitalFluid B.V.",
       "kvk": "61141208"
-    },
-    {
-      "organisation": "VitalHealth Software B.V.",
-      "kvk": "62296175"
     },
     {
       "organisation": "Vitalias B.V.",
@@ -50554,6 +50722,10 @@
       "kvk": "64004147"
     },
     {
+      "organisation": "WeNet B.V.",
+      "kvk": "93316097"
+    },
+    {
       "organisation": "Wenneker.TV B.V.",
       "kvk": "34323979"
     },
@@ -51162,10 +51334,6 @@
       "kvk": "34103489"
     },
     {
-      "organisation": "Worldwide Flight Services Holland B.V.",
-      "kvk": "54969565"
-    },
-    {
       "organisation": "Worley Nederland B.V.",
       "kvk": "24301248"
     },
@@ -51770,10 +51938,6 @@
       "kvk": "83114971"
     },
     {
-      "organisation": "YourCampus B.V.",
-      "kvk": "81844646"
-    },
-    {
       "organisation": "Your-Career B.V.",
       "kvk": "64784541"
     },
@@ -51998,10 +52162,6 @@
       "kvk": "94879885"
     },
     {
-      "organisation": "Zenovo",
-      "kvk": "93425368"
-    },
-    {
       "organisation": "Zensar Information Technologies B.V.",
       "kvk": "77999940"
     },
@@ -52188,10 +52348,6 @@
     {
       "organisation": "ZmartZone Holding B.V.",
       "kvk": "67736513"
-    },
-    {
-      "organisation": "ZNAPZ B.V.",
-      "kvk": "52889300"
     },
     {
       "organisation": "ZoBio B.V.",

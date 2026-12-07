@@ -1,9 +1,9 @@
 {
   "category": "research",
   "source_url": "https://ind.nl/en/public-register-recognised-sponsors/public-register-research",
-  "source_last_updated": "3 November 2026",
-  "scraped_at": "2026-11-30T18:38:52.494493+00:00",
-  "count": 165,
+  "source_last_updated": "1 December 2026",
+  "scraped_at": "2026-12-07T18:43:28.907734+00:00",
+  "count": 162,
   "organisations": [
     {
       "organisation": "Academisch Ziekenhuis Maastricht",
@@ -244,10 +244,6 @@
     {
       "organisation": "Merus B.V.",
       "kvk": "98602152"
-    },
-    {
-      "organisation": "Merus N.V.",
-      "kvk": "30189136"
     },
     {
       "organisation": "Microflown Technologies B.V.",
@@ -574,10 +570,6 @@
       "kvk": "34373620"
     },
     {
-      "organisation": "TBCertain B.V.",
-      "kvk": "74387502"
-    },
-    {
       "organisation": "Technische Universiteit Delft",
       "kvk": "27364265"
     },
@@ -636,10 +628,6 @@
     {
       "organisation": "Universiteit van Tilburg",
       "kvk": "41095855"
-    },
-    {
-      "organisation": "Vargonen B.V.",
-      "kvk": "34354650"
     },
     {
       "organisation": "VSL B.V.",

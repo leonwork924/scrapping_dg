@@ -1,26 +1,363 @@
 {
-  "generated_at": "2026-11-30T18:38:52.494493+00:00",
+  "generated_at": "2026-12-07T18:43:28.907734+00:00",
   "categories": {
     "work": {
-      "source_last_updated": "3 November 2026",
+      "source_last_updated": "1 December 2026",
       "is_baseline": false,
-      "new_count": 0,
-      "new_organisations": []
+      "new_count": 84,
+      "new_organisations": [
+        {
+          "organisation": "10 Select B.V.",
+          "kvk": "61666246"
+        },
+        {
+          "organisation": "42NL B.V.",
+          "kvk": "98649574"
+        },
+        {
+          "organisation": "50five B.V.",
+          "kvk": "66605938"
+        },
+        {
+          "organisation": "Adelaer Management Services B.V.",
+          "kvk": "75245124"
+        },
+        {
+          "organisation": "Agro Truck en Trailer Service B.V.",
+          "kvk": "08109934"
+        },
+        {
+          "organisation": "Amcor Flexibles Zutphen B.V.",
+          "kvk": "08016794"
+        },
+        {
+          "organisation": "AMRUT DISTILLERIES PRIVATE LIMITED",
+          "kvk": "95293906"
+        },
+        {
+          "organisation": "Amvi B.V.",
+          "kvk": "64434125"
+        },
+        {
+          "organisation": "Aqua Vision B.V.",
+          "kvk": "11018516"
+        },
+        {
+          "organisation": "Beauty Business Holland B.V.",
+          "kvk": "95856625"
+        },
+        {
+          "organisation": "Beurs van Berlage Exploitatie B.V.",
+          "kvk": "34306603"
+        },
+        {
+          "organisation": "Bioplastics B.V.",
+          "kvk": "14060982"
+        },
+        {
+          "organisation": "BlueOOS B.V.",
+          "kvk": "20149791"
+        },
+        {
+          "organisation": "BMT Netherlands B.V.",
+          "kvk": "57694192"
+        },
+        {
+          "organisation": "Booking Partner Division NL B.V.",
+          "kvk": "42139281"
+        },
+        {
+          "organisation": "Bouw-Adviesbureau Van der Zanden B.V.",
+          "kvk": "17176372"
+        },
+        {
+          "organisation": "Brilliance B.V.",
+          "kvk": "86242768"
+        },
+        {
+          "organisation": "Brouwers Industrial Services B.V.",
+          "kvk": "74490117"
+        },
+        {
+          "organisation": "BTG Electronics Design B.V.",
+          "kvk": "24375374"
+        },
+        {
+          "organisation": "Cato Composites B.V.",
+          "kvk": "30249080"
+        },
+        {
+          "organisation": "Centrum Voor Tandheelhunde Helmond B.V.",
+          "kvk": "96929588"
+        },
+        {
+          "organisation": "CEYAS B.V.",
+          "kvk": "97826790"
+        },
+        {
+          "organisation": "CGM Continental B.V.",
+          "kvk": "42081871"
+        },
+        {
+          "organisation": "CMC International Trade & Service B.V.",
+          "kvk": "77743008"
+        },
+        {
+          "organisation": "DACCS B.V.",
+          "kvk": "83537848"
+        },
+        {
+          "organisation": "Dalli-De Klok B.V.",
+          "kvk": "14054023"
+        },
+        {
+          "organisation": "Dash0 B.V.",
+          "kvk": "42115158"
+        },
+        {
+          "organisation": "Den Bosch Engineering",
+          "kvk": "88476235"
+        },
+        {
+          "organisation": "Dutch Bestsellers B.V.",
+          "kvk": "18060693"
+        },
+        {
+          "organisation": "EATRIS ERIC",
+          "kvk": "59239247"
+        },
+        {
+          "organisation": "Ecoson B.V.",
+          "kvk": "01050101"
+        },
+        {
+          "organisation": "E-Label Brabant B.V.",
+          "kvk": "93392559"
+        },
+        {
+          "organisation": "Elysee Netherlands B.V.",
+          "kvk": "85860042"
+        },
+        {
+          "organisation": "Fil Investment Management (Luxembourg) S.à r.l. Netherlands Branch.",
+          "kvk": "42027030"
+        },
+        {
+          "organisation": "Fruitmasters Veiling B.V.",
+          "kvk": "11018591"
+        },
+        {
+          "organisation": "G4S Beheer B.V.",
+          "kvk": "33145682"
+        },
+        {
+          "organisation": "Groove Quantum B.V.",
+          "kvk": "92696112"
+        },
+        {
+          "organisation": "Haan Industrial Services B.V.",
+          "kvk": "14634548"
+        },
+        {
+          "organisation": "HC to Green B.V.",
+          "kvk": "92054692"
+        },
+        {
+          "organisation": "HeadFirst B.V.",
+          "kvk": "34091804"
+        },
+        {
+          "organisation": "Hikari Miso Trading (EU) B.V.",
+          "kvk": "42155515"
+        },
+        {
+          "organisation": "Hofsecure",
+          "kvk": "72468440"
+        },
+        {
+          "organisation": "icetubs B.V.",
+          "kvk": "87358891"
+        },
+        {
+          "organisation": "ICEYE Netherlands B.V.",
+          "kvk": "42031864"
+        },
+        {
+          "organisation": "In2Dialog B.V.",
+          "kvk": "88334716"
+        },
+        {
+          "organisation": "Infinity Analysis & Consultancy B.V.",
+          "kvk": "67965660"
+        },
+        {
+          "organisation": "Interdobs B.V.",
+          "kvk": "24384758"
+        },
+        {
+          "organisation": "Interface International B.V.",
+          "kvk": "09035655"
+        },
+        {
+          "organisation": "ISNL B.V.",
+          "kvk": "97958026"
+        },
+        {
+          "organisation": "Kaminski Advies B.V.",
+          "kvk": "86918850"
+        },
+        {
+          "organisation": "KB Segro B.V.",
+          "kvk": "84718048"
+        },
+        {
+          "organisation": "Kernpraktijken Fysiogroep Zaandam",
+          "kvk": "72773634"
+        },
+        {
+          "organisation": "Kineto B.V.",
+          "kvk": "42092048"
+        },
+        {
+          "organisation": "Makker Hoortoestellen Retail B.V.",
+          "kvk": "80829295"
+        },
+        {
+          "organisation": "MarvelXai B.V.",
+          "kvk": "96622970"
+        },
+        {
+          "organisation": "MatcHR B.V.",
+          "kvk": "72759291"
+        },
+        {
+          "organisation": "MHP Trade B.V.",
+          "kvk": "71930973"
+        },
+        {
+          "organisation": "MMBS Holding B.V.",
+          "kvk": "30236174"
+        },
+        {
+          "organisation": "Mount Analytics B.V.",
+          "kvk": "90564324"
+        },
+        {
+          "organisation": "Movares Nederland B.V.",
+          "kvk": "30124367"
+        },
+        {
+          "organisation": "NED Engineering B.V.",
+          "kvk": "67315178"
+        },
+        {
+          "organisation": "Nxt Museum B.V.",
+          "kvk": "99273071"
+        },
+        {
+          "organisation": "OneLane Staffing & Corporate Services B.V.",
+          "kvk": "87895129"
+        },
+        {
+          "organisation": "Palm-Co B.V.",
+          "kvk": "72113367"
+        },
+        {
+          "organisation": "Qube Research & Technologies Paris SAS, Netherlands Branch",
+          "kvk": "98590308"
+        },
+        {
+          "organisation": "Red Detachering B.V.",
+          "kvk": "60845309"
+        },
+        {
+          "organisation": "Refined Technologies EU B.V.",
+          "kvk": "70663270"
+        },
+        {
+          "organisation": "Resonate Labs B.V.",
+          "kvk": "98891340"
+        },
+        {
+          "organisation": "Robeco Institutional Asset Management B.V.",
+          "kvk": "24123167"
+        },
+        {
+          "organisation": "Roularta Media Nederland B.V.",
+          "kvk": "32055487"
+        },
+        {
+          "organisation": "Royal Pride Holland B.V.",
+          "kvk": "18082234"
+        },
+        {
+          "organisation": "S2IX International",
+          "kvk": "73325066"
+        },
+        {
+          "organisation": "SD Worx Nederland B.V.",
+          "kvk": "62997734"
+        },
+        {
+          "organisation": "Skyline Air Services B.V.",
+          "kvk": "57078815"
+        },
+        {
+          "organisation": "Stichting Z-CERT",
+          "kvk": "67374972"
+        },
+        {
+          "organisation": "Sunda B.V.",
+          "kvk": "70455325"
+        },
+        {
+          "organisation": "Teampraktijk Krog",
+          "kvk": "66373115"
+        },
+        {
+          "organisation": "TMA Logistics B.V.",
+          "kvk": "67656285"
+        },
+        {
+          "organisation": "Total Care Logistics B.V.",
+          "kvk": "68813058"
+        },
+        {
+          "organisation": "Trans-People B.V.",
+          "kvk": "80141684"
+        },
+        {
+          "organisation": "Tresprimos B.V.",
+          "kvk": "52196380"
+        },
+        {
+          "organisation": "Van Leeuwen Truckservice B.V.",
+          "kvk": "29018034"
+        },
+        {
+          "organisation": "Vision-Box Netherlands B.V.",
+          "kvk": "61639516"
+        },
+        {
+          "organisation": "WeNet B.V.",
+          "kvk": "93316097"
+        }
+      ]
     },
     "exchange": {
-      "source_last_updated": "3 November 2026",
+      "source_last_updated": "1 December 2026",
       "is_baseline": false,
       "new_count": 0,
       "new_organisations": []
     },
     "study": {
-      "source_last_updated": "3 November 2026",
+      "source_last_updated": "1 December 2026",
       "is_baseline": false,
       "new_count": 0,
       "new_organisations": []
     },
     "research": {
-      "source_last_updated": "3 November 2026",
+      "source_last_updated": "1 December 2026",
       "is_baseline": false,
       "new_count": 0,
       "new_organisations": []
